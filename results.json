@@ -1,0 +1,120 @@
+{
+  "models": {
+    "linear_svm": {
+      "best_params": {
+        "clf__C": 0.1
+      },
+      "cv_acc": 0.9376503697246772,
+      "test_acc": 0.9619952494061758
+    },
+    "logistic_regression": {
+      "best_params": {
+        "clf__C": 0.1
+      },
+      "cv_acc": 0.9347829873333889,
+      "test_acc": 0.9497794367153037
+    }
+  },
+  "selected": "linear_svm",
+  "report": {
+    "LAYING": {
+      "precision": 1.0,
+      "recall": 0.9795158286778398,
+      "f1-score": 0.9896519285042333,
+      "support": 537.0
+    },
+    "SITTING": {
+      "precision": 0.9638009049773756,
+      "recall": 0.8676171079429735,
+      "f1-score": 0.9131832797427653,
+      "support": 491.0
+    },
+    "STANDING": {
+      "precision": 0.8777589134125636,
+      "recall": 0.9718045112781954,
+      "f1-score": 0.9223907225691347,
+      "support": 532.0
+    },
+    "WALKING": {
+      "precision": 0.9724409448818898,
+      "recall": 0.9959677419354839,
+      "f1-score": 0.9840637450199203,
+      "support": 496.0
+    },
+    "WALKING_DOWNSTAIRS": {
+      "precision": 1.0,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9915966386554622,
+      "support": 420.0
+    },
+    "WALKING_UPSTAIRS": {
+      "precision": 0.9786780383795309,
+      "recall": 0.9745222929936306,
+      "f1-score": 0.9765957446808511,
+      "support": 471.0
+    },
+    "accuracy": 0.9619952494061758,
+    "macro avg": {
+      "precision": 0.9654464669418933,
+      "recall": 0.9621268026935761,
+      "f1-score": 0.9629136765287277,
+      "support": 2947.0
+    },
+    "weighted avg": {
+      "precision": 0.9638554635281819,
+      "recall": 0.9619952494061758,
+      "f1-score": 0.9620192541150682,
+      "support": 2947.0
+    }
+  },
+  "confusion": {
+    "LAYING": {
+      "LAYING": 526,
+      "SITTING": 0,
+      "STANDING": 0,
+      "WALKING": 0,
+      "WALKING_DOWNSTAIRS": 0,
+      "WALKING_UPSTAIRS": 0
+    },
+    "SITTING": {
+      "LAYING": 0,
+      "SITTING": 426,
+      "STANDING": 15,
+      "WALKING": 0,
+      "WALKING_DOWNSTAIRS": 1,
+      "WALKING_UPSTAIRS": 0
+    },
+    "STANDING": {
+      "LAYING": 11,
+      "SITTING": 61,
+      "STANDING": 517,
+      "WALKING": 0,
+      "WALKING_DOWNSTAIRS": 0,
+      "WALKING_UPSTAIRS": 0
+    },
+    "WALKING": {
+      "LAYING": 0,
+      "SITTING": 0,
+      "STANDING": 0,
+      "WALKING": 494,
+      "WALKING_DOWNSTAIRS": 2,
+      "WALKING_UPSTAIRS": 12
+    },
+    "WALKING_DOWNSTAIRS": {
+      "LAYING": 0,
+      "SITTING": 0,
+      "STANDING": 0,
+      "WALKING": 0,
+      "WALKING_DOWNSTAIRS": 413,
+      "WALKING_UPSTAIRS": 0
+    },
+    "WALKING_UPSTAIRS": {
+      "LAYING": 0,
+      "SITTING": 4,
+      "STANDING": 0,
+      "WALKING": 2,
+      "WALKING_DOWNSTAIRS": 4,
+      "WALKING_UPSTAIRS": 459
+    }
+  }
+}

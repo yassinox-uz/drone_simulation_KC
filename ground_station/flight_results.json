@@ -1,0 +1,108 @@
+{
+  "best_params": {
+    "clf__C": 0.01
+  },
+  "cv_acc": 0.9797222222222223,
+  "test_acc": 0.9932098765432099,
+  "report": {
+    "CLIMB": {
+      "precision": 1.0,
+      "recall": 0.9740740740740741,
+      "f1-score": 0.9868667917448405,
+      "support": 270.0
+    },
+    "DESCEND": {
+      "precision": 1.0,
+      "recall": 0.9925925925925926,
+      "f1-score": 0.9962825278810409,
+      "support": 270.0
+    },
+    "FORWARD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 270.0
+    },
+    "HOVER": {
+      "precision": 0.96415770609319,
+      "recall": 0.9962962962962963,
+      "f1-score": 0.9799635701275046,
+      "support": 270.0
+    },
+    "LANDED": {
+      "precision": 0.996309963099631,
+      "recall": 1.0,
+      "f1-score": 0.9981515711645101,
+      "support": 270.0
+    },
+    "YAW_TURN": {
+      "precision": 1.0,
+      "recall": 0.9962962962962963,
+      "f1-score": 0.9981447124304267,
+      "support": 270.0
+    },
+    "accuracy": 0.9932098765432099,
+    "macro avg": {
+      "precision": 0.9934112781988035,
+      "recall": 0.9932098765432099,
+      "f1-score": 0.9932348622247203,
+      "support": 1620.0
+    },
+    "weighted avg": {
+      "precision": 0.9934112781988034,
+      "recall": 0.9932098765432099,
+      "f1-score": 0.9932348622247206,
+      "support": 1620.0
+    }
+  },
+  "confusion": {
+    "LANDED": {
+      "LANDED": 270,
+      "HOVER": 1,
+      "CLIMB": 0,
+      "DESCEND": 0,
+      "FORWARD": 0,
+      "YAW_TURN": 0
+    },
+    "HOVER": {
+      "LANDED": 0,
+      "HOVER": 269,
+      "CLIMB": 7,
+      "DESCEND": 2,
+      "FORWARD": 0,
+      "YAW_TURN": 1
+    },
+    "CLIMB": {
+      "LANDED": 0,
+      "HOVER": 0,
+      "CLIMB": 263,
+      "DESCEND": 0,
+      "FORWARD": 0,
+      "YAW_TURN": 0
+    },
+    "DESCEND": {
+      "LANDED": 0,
+      "HOVER": 0,
+      "CLIMB": 0,
+      "DESCEND": 268,
+      "FORWARD": 0,
+      "YAW_TURN": 0
+    },
+    "FORWARD": {
+      "LANDED": 0,
+      "HOVER": 0,
+      "CLIMB": 0,
+      "DESCEND": 0,
+      "FORWARD": 270,
+      "YAW_TURN": 0
+    },
+    "YAW_TURN": {
+      "LANDED": 0,
+      "HOVER": 0,
+      "CLIMB": 0,
+      "DESCEND": 0,
+      "FORWARD": 0,
+      "YAW_TURN": 269
+    }
+  }
+}

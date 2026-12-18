@@ -1,0 +1,14 @@
+Reference,Qty,Value,Footprint,Description
+"J2,J3",2,1x19 socket,PinSocket_1x19_P2.54mm_Vertical,"1x19 female header socket 2.54 mm, one per DevKit header row"
+J4,1,MPU6050 (GY-521),PinSocket_1x08_P2.54mm_Vertical,1x08 female header socket 2.54 mm for the MPU6050 breakout
+J5,1,BMP280 (GY-BMP280),PinSocket_1x06_P2.54mm_Vertical,1x06 female header socket 2.54 mm for the BMP280 breakout
+J6,1,I2C_OUT,PinSocket_1x04_P2.54mm_Vertical,"1x04 female header socket 2.54 mm, external I2C expansion"
+R2+R3,2,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"Resistor 4.7 kOhm 1/4 W through-hole, I2C pull-up"
+R1,1,330R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"Resistor 330 Ohm 1/4 W through-hole, LED series resistor"
+D1,1,LED_RED,LED_D3.0mm,LED 3 mm red through-hole
+C2,1,100nF,C_Disc_D3.0mm_W2.0mm_P2.50mm,"Ceramic disc capacitor 100 nF, 3.3 V rail decoupling, >=16 V"
+C1,1,10uF,CP_Radial_D5.0mm_P2.00mm,"Electrolytic capacitor 10 uF radial 5 mm, >=10 V (observe polarity)"
+(plug-in),1,ESP32-DevKitC V4,-,"ESP32 development board, 2x19 headers, micro-USB (NOT soldered to this PCB)"
+(plug-in),1,MPU6050 breakout,-,"GY-521-style module, 8-pin header VCC GND SCL SDA XDA XCL AD0 INT (check your silkscreen)"
+(plug-in),1,BMP280 breakout,-,"GY-BMP280-style module, 6-pin header VCC GND SCL SDA CSB SDO (check your silkscreen)"
+H1-H4,4,M3 screw (optional),MountingHole_3.2mm_M3,"Mounting hardware, board only, not in schematic"

@@ -1,0 +1,698 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-11T19:43:22",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/5d1da00f-5c64-55c6-a8e5-8c293ac267c6",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 [+3V3]",
+                            "pos": {
+                                "x": 53.34,
+                                "y": 78.74
+                            },
+                            "uuid": "fb89e972-9516-545f-99a9-1c0064f3122d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR02 [GND]",
+                            "pos": {
+                                "x": 53.34,
+                                "y": 111.76
+                            },
+                            "uuid": "d00e91fc-6464-52b7-95c5-8ec34e0e0f47"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [ESP32_DevKitC_V4_J2]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 101.6
+                            },
+                            "uuid": "316edc00-a380-5f54-97f1-cb4c96f2c5bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Telemetry'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [ESP32_DevKitC_V4_J2]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 101.6
+                            },
+                            "uuid": "316edc00-a380-5f54-97f1-cb4c96f2c5bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 190.5
+                            },
+                            "uuid": "d6e4b3f1-d6b5-5b4a-ba5a-556fa9e5c3ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 190.5
+                            },
+                            "uuid": "d6e4b3f1-d6b5-5b4a-ba5a-556fa9e5c3ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'LED_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [LED_V]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 203.2
+                            },
+                            "uuid": "f51e38c9-c494-5d64-96f0-b53b85975353"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Telemetry'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [LED_V]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 203.2
+                            },
+                            "uuid": "f51e38c9-c494-5d64-96f0-b53b85975353"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR16 [GND]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 209.55
+                            },
+                            "uuid": "ae30790d-74b1-59ee-b401-662bddd4ef36"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR03 [GND]",
+                            "pos": {
+                                "x": 135.89,
+                                "y": 78.74
+                            },
+                            "uuid": "b367730a-3a83-5abb-adf0-d1397151e746"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR04 [GND]",
+                            "pos": {
+                                "x": 135.89,
+                                "y": 93.98
+                            },
+                            "uuid": "cd354933-9c60-5d79-a11f-08f1444b3d53"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [ESP32_DevKitC_V4_J3]",
+                            "pos": {
+                                "x": 146.05,
+                                "y": 101.6
+                            },
+                            "uuid": "5051030d-f063-51d7-b252-d51e98ce75db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Telemetry'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [ESP32_DevKitC_V4_J3]",
+                            "pos": {
+                                "x": 146.05,
+                                "y": 101.6
+                            },
+                            "uuid": "5051030d-f063-51d7-b252-d51e98ce75db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR14 [+3V3]",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 146.05
+                            },
+                            "uuid": "976725fc-ebee-5ba5-91e0-786e8dd78e51"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R]",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 152.4
+                            },
+                            "uuid": "5881d69b-e2a4-5e35-bd14-ceae90d3d04e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R]",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 152.4
+                            },
+                            "uuid": "5881d69b-e2a4-5e35-bd14-ceae90d3d04e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR15 [+3V3]",
+                            "pos": {
+                                "x": 203.2,
+                                "y": 146.05
+                            },
+                            "uuid": "c2fbccf7-8cc7-5b74-aa64-ff011fc85edc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R]",
+                            "pos": {
+                                "x": 203.2,
+                                "y": 152.4
+                            },
+                            "uuid": "05e36431-cb82-5d9c-b3cd-bdfc61b97b36"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R]",
+                            "pos": {
+                                "x": 203.2,
+                                "y": 152.4
+                            },
+                            "uuid": "05e36431-cb82-5d9c-b3cd-bdfc61b97b36"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR17 [+3V3]",
+                            "pos": {
+                                "x": 215.9,
+                                "y": 146.05
+                            },
+                            "uuid": "5b7f57c6-2c3f-5fff-8c59-c7b540d1fb84"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 215.9,
+                                "y": 152.4
+                            },
+                            "uuid": "cf36ed98-86fe-5740-b2d8-da4f15997b20"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 215.9,
+                                "y": 152.4
+                            },
+                            "uuid": "cf36ed98-86fe-5740-b2d8-da4f15997b20"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR18 [GND]",
+                            "pos": {
+                                "x": 215.9,
+                                "y": 158.75
+                            },
+                            "uuid": "16ed2666-b793-5bc2-a7bd-3e03fc44d048"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR19 [+3V3]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 146.05
+                            },
+                            "uuid": "48bc64f8-288b-5567-8574-c9078b440e9f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C_Polarized]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 152.4
+                            },
+                            "uuid": "d56d92cc-7704-5c24-bdc7-91ff88cc520e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C_Polarized]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 152.4
+                            },
+                            "uuid": "d56d92cc-7704-5c24-bdc7-91ff88cc520e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR20 [GND]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 158.75
+                            },
+                            "uuid": "767c6e96-3560-5f5c-b4ab-8be377d2d4f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR05 [+3V3]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 54.61
+                            },
+                            "uuid": "404db25e-c696-554b-ac76-c017b33bced4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR06 [GND]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 57.15
+                            },
+                            "uuid": "1015a491-ac0c-5a50-a0df-0e984f7981ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR07 [GND]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 69.85
+                            },
+                            "uuid": "080d3999-acc7-5e8c-8e2d-7be33edc2ce0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR08 [+3V3]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 120.65
+                            },
+                            "uuid": "52affd50-60fe-5a21-89e3-541e8e944a31"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR09 [GND]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 123.19
+                            },
+                            "uuid": "5e7cc200-66c8-5677-bb50-36572b8fba5f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR10 [+3V3]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 130.81
+                            },
+                            "uuid": "e33306a7-9d43-5b97-98e0-9203b071550a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR11 [GND]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 133.35
+                            },
+                            "uuid": "9a8fd5f4-bf57-51b1-bf23-84eba84053fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR12 [+3V3]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 173.99
+                            },
+                            "uuid": "2db38b77-2e0e-5d55-9334-af12d51c6fb9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG01 [PWR_FLAG]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 173.99
+                            },
+                            "uuid": "5b521395-fe30-56cb-9636-a258a7a09b4d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG02 [PWR_FLAG]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 176.53
+                            },
+                            "uuid": "5d68085a-bab8-5d1e-a61b-870221413603"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR13 [GND]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 176.53
+                            },
+                            "uuid": "838362c6-fbc4-537f-8270-9ddd3b529039"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [MPU6050_GY521]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 63.5
+                            },
+                            "uuid": "9f3bcc31-62f0-58ae-845e-9ce06323f91c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Telemetry'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [MPU6050_GY521]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 63.5
+                            },
+                            "uuid": "9f3bcc31-62f0-58ae-845e-9ce06323f91c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J5 [BMP280_GYBMP280]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 127.0
+                            },
+                            "uuid": "91ee6ab6-1e3f-59cc-a30c-c23ffdb284f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Telemetry'",
+                    "items": [
+                        {
+                            "description": "Symbol J5 [BMP280_GYBMP280]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 127.0
+                            },
+                            "uuid": "91ee6ab6-1e3f-59cc-a30c-c23ffdb284f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J6 [I2C_OUT]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 177.8
+                            },
+                            "uuid": "3ed8ae15-fa0b-5825-b8b3-13a5c868505e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Telemetry'",
+                    "items": [
+                        {
+                            "description": "Symbol J6 [I2C_OUT]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 177.8
+                            },
+                            "uuid": "3ed8ae15-fa0b-5825-b8b3-13a5c868505e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "telemetry.kicad_sch"
+}
